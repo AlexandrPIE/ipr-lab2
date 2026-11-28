@@ -1,0 +1,15 @@
+# Настройки и секреты: передаются при запуске контейнера
+.env
+.env.example
+
+# Мусор Python
+__pycache__
+*.pyc
+.venv
+
+# Файлы, которые не нужны внутри образа
+.git
+.gitignore
+Dockerfile
+.dockerignore
+*.md

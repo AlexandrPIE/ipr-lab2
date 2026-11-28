@@ -1,0 +1,5 @@
+python/flask/.venv
+review.md
+task.md
+app/.env
+__pycache__/
